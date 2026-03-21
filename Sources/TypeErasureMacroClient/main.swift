@@ -1,4 +1,4 @@
-import TypeErasureMacro
+import TypeErasure
 import SwiftUI
 
 @TypeErasure
